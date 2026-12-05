@@ -6,9 +6,8 @@
 
 Software Engineering Master's graduate specializing in **Java/Spring Boot**, **Python/Django**, and **React.js** — building secure REST APIs, ETL/RAG pipelines, and observable production systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed0ulkadi)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedoulkadi03@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/mohamed0ulkadi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed0ulkadi)
 
 </div>
 
