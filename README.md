@@ -4,15 +4,17 @@
   <strong>Software Engineer</strong> · Full-Stack Development · Backend Engineering · Data & Applied AI
 </p>
 
+<div align="center">
 <p align="center">
   I build web applications, backend services, and data-driven solutions with a focus on clean architecture,
   maintainability, and practical business impact.
 </p>
 
-<p align="center">
-  <a href="mailto:mohamedoulkadi03@gmail.com">Email</a> ·
-  <a href="https://www.linkedin.com/in/mohamed0ulkadi">LinkedIn</a> 
-</p>
+
+  [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedoulkadi03@gmail.com)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed0ulkadi)
+
+</div>
 
 ---
 
