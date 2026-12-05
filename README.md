@@ -24,7 +24,7 @@
 - Experience designing APIs, working with relational and NoSQL databases, and building data-processing workflows.
 - Applied experience with **ETL**, data warehousing, predictive modelling, and model explainability.
 - Interested in backend engineering, scalable systems, data engineering, and applied AI.
-- Based in **Agadir, Morocco**.
+- Based in **Morocco**.
 
 ## Technical Skills
 
