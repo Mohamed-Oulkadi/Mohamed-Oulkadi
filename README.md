@@ -12,7 +12,6 @@
 <p align="center">
   <a href="mailto:mohamedoulkadi03@gmail.com">Email</a> ·
   <a href="https://www.linkedin.com/in/mohamed0ulkadi">LinkedIn</a> ·
-  <a href="https://github.com/Mohamed-Oulkadi">GitHub</a>
 </p>
 
 ---
