@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Mohamed Oulkadi</h1>
+ <h1 align="center">Hi, I'm Mohamed Oulkadi</h1>
 
 <p align="center">
   <strong>Software Engineer</strong> · Full-Stack Development · Backend Engineering · Data & Applied AI
@@ -10,10 +10,8 @@
   maintainability, and practical business impact.
 </p>
 
-
   [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mohamedoulkadi03@gmail.com)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed0ulkadi)
-
 </div>
 
 ---
@@ -22,7 +20,7 @@
 
 - Software engineering background from **Ibn Zohr University**.
 - Backend development with **Java / Spring Boot** and **Python / Django REST Framework**.
-- Frontend development with **React** and **Angular**.
+- Frontend and mobile development with **React**, **Angular**, and **Flutter**.
 - Experience designing APIs, working with relational and NoSQL databases, and building data-processing workflows.
 - Applied experience with **ETL**, data warehousing, predictive modelling, and model explainability.
 - Interested in backend engineering, scalable systems, data engineering, and applied AI.
@@ -42,9 +40,10 @@
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Django REST Framework](https://img.shields.io/badge/Django_REST_Framework-A30000?style=flat-square&logo=django&logoColor=white)
 
-**Frontend**  
+**Frontend & Mobile Development**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
 **Databases & Data**  
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
